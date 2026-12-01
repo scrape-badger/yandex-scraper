@@ -1,0 +1,53 @@
+{
+  "result_count": 6,
+  "markets": [
+    {
+      "code": "tr",
+      "name": "Turkey",
+      "domain": "yandex.com.tr",
+      "country_code": "TR",
+      "default_lr": 11508,
+      "lang": "tr"
+    },
+    {
+      "code": "com",
+      "name": "International (English)",
+      "domain": "yandex.com.tr",
+      "country_code": "TR",
+      "default_lr": 84,
+      "lang": "en"
+    },
+    {
+      "code": "ru",
+      "name": "Russia",
+      "domain": "yandex.ru",
+      "country_code": "RU",
+      "default_lr": 225,
+      "lang": "ru"
+    },
+    {
+      "code": "by",
+      "name": "Belarus",
+      "domain": "yandex.by",
+      "country_code": "BY",
+      "default_lr": 149,
+      "lang": "ru"
+    },
+    {
+      "code": "kz",
+      "name": "Kazakhstan",
+      "domain": "yandex.kz",
+      "country_code": "KZ",
+      "default_lr": 159,
+      "lang": "ru"
+    },
+    {
+      "code": "uz",
+      "name": "Uzbekistan",
+      "domain": "yandex.uz",
+      "country_code": "UZ",
+      "default_lr": 171,
+      "lang": "ru"
+    }
+  ]
+}
