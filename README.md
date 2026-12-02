@@ -163,7 +163,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (4 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (8 KB)
 
 ### Search Yandex in Russian for a city
 
@@ -202,7 +202,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-russian.mjs) · [cURL](examples/curl/search-russian.sh) · [Output sample](output-samples/search-russian.json) (4 KB)
+[Node.js](examples/nodejs/search-russian.mjs) · [cURL](examples/curl/search-russian.sh) · [Output sample](output-samples/search-russian.json) (7 KB)
 
 ### Search Yandex Images
 
@@ -271,7 +271,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/reverse-image.mjs) · [cURL](examples/curl/reverse-image.sh) · [Output sample](output-samples/reverse-image.json) (51 KB)
+[Node.js](examples/nodejs/reverse-image.mjs) · [cURL](examples/curl/reverse-image.sh) · [Output sample](output-samples/reverse-image.json) (50 KB)
 
 ### List markets
 
@@ -311,22 +311,24 @@ A real response from `GET /v1/yandex/search`, trimmed to the first items of each
   "organic_results": [
     {
       "position": 1,
-      "title": "TechRadar | TheBestStudentLaptopsin 2026: Our Top...",
+      "title": "TechRadar | The Best Student Laptops in 2026: Our Top...",
       "url": "https://www.techradar.com/computing/laptops/best-student-laptops",
-      "displayed_url": "TechRadar",
+      "displayed_url": "techradar.com › computing › laptops › best-student",
+      "site_name": "TechRadar",
       "domain": "techradar.com",
-      "snippet": null,
-      "favicon": null,
+      "snippet": "Understanding what makes a good laptop for students is more than just knowing an awful lot about laptops (although I do know an awful lot about laptops...",
+      "favicon": "https://favicon.yandex.net/favicon/v2/https://www.techradar.com?size=32&stub=1",
       "sitelinks": []
     },
     {
       "position": 2,
-      "title": "BestLaptopsforStudents(2026) — Tested & Ranked",
-      "url": "https://www.bestlaptop.deals/articles/best-laptops-for-students-2025",
-      "displayed_url": "Bestlaptop.deals",
+      "title": "Guide: Best Laptops For Students in 2026",
+      "url": "https://www.bestlaptop.deals/articles/best-laptops-for-students-in-2026",
+      "displayed_url": "bestlaptop.deals › articles › best-laptops-for",
+      "site_name": "Bestlaptop.deals",
       "domain": "bestlaptop.deals",
-      "snippet": null,
-      "favicon": null,
+      "snippet": "Find out our picks of the 10 best student laptops for 2026, with picks for every budget, course, and need from everyday study to gaming and engineering.",
+      "favicon": "https://favicon.yandex.net/favicon/v2/https://www.bestlaptop.deals?size=32&stub=1",
       "sitelinks": []
     }
   ],
